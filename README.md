@@ -1,34 +1,23 @@
-# Team NRodrigo — site institucional
+# Team NRodrigo — Muay Thai
 
-Site estático em HTML, CSS e JavaScript, pronto para publicar no GitHub Pages.
+Site estático da equipe, com galeria de fotos, vídeos de treino e links para contato pelo Instagram.
 
-## Publicar
+## Site publicado
 
-1. Envie os arquivos deste diretório para a raiz de um repositório GitHub.
-2. No GitHub, abra **Settings → Pages**.
-3. Em **Build and deployment**, escolha **Deploy from a branch**, selecione `main` e a pasta `/ (root)`.
-4. Salve e aguarde a URL de publicação aparecer nessa página.
+[Acessar o site](https://profra1.github.io/team-nrodrigo-site/)
 
-O site usa o Instagram da equipe como contato para informações de localização, horários e aulas. Atualize o conteúdo se quiser adicionar esses dados.
+O repositório publica automaticamente as alterações no GitHub Pages por meio do workflow em `.github/workflows/pages.yml`. A publicação ocorre após cada atualização da branch `main`.
 
-## Área de vídeos
+## Fotos e vídeos
 
-A seção **Vídeos** já está na página, com espaços preparados para aulas de clinch, sparring e fundamentos. Os cards mostram “Aula em breve” até receberem links ou arquivos reais.
+- As fotos da equipe ficam na pasta `images/`.
+- Os players da seção **Vídeos** usam `videos/treino-02.mp4` e `videos/treino-03.mp4`.
+- Para substituir um vídeo, envie o novo arquivo para `videos/` e atualize o caminho no `index.html`.
+- Os vídeos usam `preload="metadata"`, então o arquivo só começa a carregar quando a pessoa interage com o player.
 
-Para publicar uma aula, substitua o bloco `.video-poster` do card correspondente por um player, por exemplo:
+Os títulos e descrições dos cards podem ser ajustados no `index.html` para combinar com o conteúdo de cada aula.
 
-```html
-<video controls preload="metadata" poster="videos/capa-clinch.jpg">
-  <source src="videos/clinch-controle.mp4" type="video/mp4">
-  Seu navegador não conseguiu reproduzir este vídeo.
-</video>
-```
+## Contato
 
-Coloque os arquivos na pasta `videos/` ou use um player incorporado do YouTube/Vimeo. Prefira vídeos otimizados para web para manter a página leve.
-
-## Publicação automática no GitHub Pages
-
-O workflow em `.github/workflows/pages.yml` publica o site automaticamente quando os arquivos são enviados para `main` ou `master`.
-
-Para colocar o site no ar, crie um repositório GitHub para este projeto, envie os arquivos e, em **Settings → Pages**, escolha **GitHub Actions** como fonte. O endereço público aparecerá na execução concluída do workflow.
+O site direciona as dúvidas sobre localização, horários e aulas para o [Instagram da Team NRodrigo](https://www.instagram.com/team_nrodrigo/).
 
