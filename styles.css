@@ -38,7 +38,7 @@
 .hero-art:before{inset:0;background:none;z-index:2;pointer-events:none}
 .hero-brush{display:none}
 .hero-team-photo{position:absolute;inset:0;z-index:1;display:block;width:100%;height:100%;object-fit:contain;object-position:center;mask-image:radial-gradient(ellipse 84% 86% at 50% 50%,#000 46%,rgba(0,0,0,.82) 64%,rgba(0,0,0,.42) 82%,transparent 100%)}
-.hero-art:after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,#111 0%,rgba(17,17,16,.62) 7%,transparent 22%,transparent 78%,rgba(17,17,16,.62) 93%,#111 100%),linear-gradient(180deg,#111 0%,rgba(17,17,16,.55) 7%,transparent 22%,transparent 78%,rgba(17,17,16,.55) 93%,#111 100%)}
+.hero-photo-edge-fade{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(ellipse 78% 82% at 50% 50%,transparent 36%,rgba(17,17,16,.3) 51%,rgba(17,17,16,.72) 72%,#111 100%)}
 .hero-stamp,.hero-caption{z-index:3}
 .contact{gap:34px}
 .contact-logo{display:block;flex:0 0 150px;width:150px;height:150px;object-fit:contain}
