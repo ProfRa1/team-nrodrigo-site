@@ -6,7 +6,7 @@ Site estático da equipe, com galeria de fotos, vídeos de treino e links para c
 
 [Acessar o site](https://profra1.github.io/team-nrodrigo-site/)
 
-O repositório publica automaticamente as alterações no GitHub Pages por meio do workflow em `.github/workflows/pages.yml`. A publicação ocorre após cada atualização da branch `main`.
+O GitHub Pages publica automaticamente a branch `main` a partir da raiz do repositório. Para reconfigurar, abra **Settings → Pages**, selecione **Deploy from a branch**, escolha `main` e a pasta `/ (root)`.
 
 ## Fotos e vídeos
 
